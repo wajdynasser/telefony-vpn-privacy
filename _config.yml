@@ -1,0 +1,5 @@
+title: Telefony VPN Privacy Policy
+markdown: kramdown
+kramdown:
+  parse_block_html: true
+exclude: [README.md]

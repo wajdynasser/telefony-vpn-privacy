@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="{{ page.lang }}" dir="{% if page.lang == 'ar' %}rtl{% else %}ltr{% endif %}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }}</title>
+<style>
+body { max-width: 46rem; margin: 2rem auto; padding: 0 1rem; font: 16px/1.6 system-ui, sans-serif; color: #1b1b1b; background: #fff; }
+@media (prefers-color-scheme: dark) { body { color: #e6e6e6; background: #121212; } a { color: #8ab4f8; } }
+</style>
+</head>
+<body>
+<p><a href="{{ page.other | relative_url }}" lang="{{ page.other_lang }}">{{ page.other_label }}</a></p>
+{{ content }}
+</body>
+</html>
